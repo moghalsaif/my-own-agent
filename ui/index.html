@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Errand</title><link rel="stylesheet" href="style.css"></head>
+<body>
+
+<div class="app">
+<aside class="left"><div class="logo"><i>e</i>Errand</div><h2>Today</h2><div id="cal"></div><h2>Unread</h2><div id="mail"></div><h2>Reminders</h2><div id="rem"></div><p class="demo">Demo data. Nothing here is ever sent.</p></aside>
+<section class="chat"><header><b>Your agent</b><span>model <em id="model">checking</em></span></header><div id="thread"><div class="m bot">Hi. I can check your calendar and mail, set reminders and draft messages. Anything that sends waits for your yes.</div></div>
+<div class="chips" id="chips"></div><form id="form"><input id="t" placeholder="Ask your agent to do something" autocomplete="off"><button class="send" aria-label="Send">↑</button></form></section>
+<aside class="right"><h2>Needs your yes</h2><div id="pending"></div><h2>Activity</h2><div id="log"></div></aside>
+</div>
+<script src="app.js"></script></body></html>

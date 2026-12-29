@@ -1,0 +1,28 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+button:active{transform:scale(.98)}
+table{border-collapse:collapse;width:100%}
+.load{display:flex;gap:10px;align-items:center;padding:14px 0;opacity:.85}
+.load i{width:16px;height:16px;border-radius:50%;border:2px solid currentColor;border-right-color:transparent;animation:spin .8s linear infinite;flex:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+body{background:linear-gradient(135deg,#dbe4ff,#d9f5ee);color:#14213d;height:100vh;padding:20px;overflow:hidden}
+.app{display:grid;grid-template-columns:260px 1fr 320px;gap:14px;height:100%;max-width:1400px;margin:auto}
+aside,.chat{background:#ffffffd9;border-radius:24px;padding:20px;box-shadow:0 8px 30px #23367a14;min-height:0;overflow:auto}
+.logo{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:700}.logo i{font-style:normal;width:32px;height:32px;border-radius:11px;background:#3346d3;color:#fff;display:grid;place-items:center}
+h2{font-size:11.5px;text-transform:uppercase;letter-spacing:.09em;color:#7b86a8;margin:22px 0 8px}aside h2:first-child{margin-top:0}
+.item{background:#f2f4fd;border-radius:12px;padding:9px 12px;margin-bottom:6px;font-size:13px}.none{color:#9aa3bd;font-size:13px}
+.demo{margin-top:22px;font-size:12px;color:#7b86a8}
+.chat{display:flex;flex-direction:column;overflow:hidden}.chat header{display:flex;justify-content:space-between;border-bottom:1px solid #e8ebf7;padding-bottom:12px;color:#7b86a8;font-size:13px}.chat header b{color:#14213d;font-size:15px}.chat em{font-style:normal;color:#3346d3}
+#thread{flex:1;overflow:auto;padding:16px 0;display:flex;flex-direction:column;gap:10px}
+.m{max-width:78%;padding:11px 16px;border-radius:20px;white-space:pre-wrap;overflow-wrap:anywhere}.bot{background:#f0f2fc;border-bottom-left-radius:6px;align-self:flex-start}.me{background:#3346d3;color:#fff;border-bottom-right-radius:6px;align-self:flex-end}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}.chips button{border:1px solid #cdd4f3;border-radius:999px;padding:6px 13px;font-size:12.5px;color:#3346d3;background:#fff}
+form{display:flex;gap:8px}form input{flex:1;border:1px solid #cdd4f3;border-radius:999px;padding:12px 18px;outline-color:#3346d3}
+.send{width:46px;height:46px;border-radius:50%;background:#3346d3;color:#fff;font-size:20px}
+.ask{border:2px solid #f5b301;background:#fffaeb;border-radius:16px;padding:14px;margin-bottom:10px}.ask b{font-size:13px}.ask dl{margin:8px 0;font-size:12.5px}.ask dt{color:#8a7440;font-size:11px;text-transform:uppercase}.ask dd{margin-bottom:5px;overflow-wrap:anywhere}
+.ask div{display:flex;gap:8px}.ask button{flex:1;border-radius:999px;padding:8px;font-weight:650}.yes{background:#0f9f6e;color:#fff}.no{background:#fff;border:1px solid #d6d9e6}
+.ev{display:flex;gap:9px;font-size:12.5px;padding:5px 0;align-items:center}.ev i{width:8px;height:8px;border-radius:50%;background:#3346d3;flex:none}.ev.queued i{background:#f5b301}.ev.approved_and_ran i{background:#0f9f6e}.ev.rejected i,.ev.error i{background:#d64545}.ev small{margin-left:auto;color:#9aa3bd}
+.load{color:#7b86a8;padding:4px 0}.err{color:#d64545}
+@media(max-width:1000px){body{height:auto;overflow:auto}.app{grid-template-columns:1fr;height:auto}.chat{height:70vh}}
